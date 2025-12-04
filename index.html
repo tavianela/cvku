@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>seputar olahan ayam</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Basic styling for recipe cards */
+        .recipe-card {
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .recipe-card h3 {
+            color: #333;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        .recipe-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+        .read-more-btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+        .read-more-btn:hover {
+            background-color: #0056b3;
+        }
+        .recipe-details {
+            margin-top: 15px;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        .recipe-details.hidden {
+            display: none;
+        }
+        .recipe-details p {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        .recipe-details strong {
+            color: #555;
+        }
+    </style>
+</head>
+<body onload="checkUserRole()">
+    <div class="container">
+        <nav>
+            <a href="cv.html">Profil</a>
+            <a href="index.html" class="active">artikel saya</a>
+            <a href="skills.html">Skills</a>
+        </nav>
+        <main class="content">
+            <h1 style="text-align: center;">seputar olahan ayam</h1>
+            
+            <article class="recipe-card">
+                <h3>Ayam Bakar</h3>
+                <div class="recipe-image-container">
+                    <img src="ayamayam/ayambakar.JPG" alt="Ayam Bakar" class="recipe-image">
+                    <button class="read-more-btn">selengkapnya baca disini</button>
+                </div>
+                <div class="recipe-details hidden">
+                    <p><strong>Manfaat:</strong> Olahan ayam bakar memberi protein dari daging ayam serta rempah-rempah yang dapat meningkatkan cita rasa tanpa menambah lemak dari saus berlebihan. Karena dipanggang, lemaknya bisa lebih terkendali dibanding menggoreng dalam minyak banyak.</p>
+                    <p><strong>Bahan:</strong> ± 800 g ayam (1 ekor potong-potong), 10 butir bawang merah, 5 siung bawang putih, 1 sdm ketumbar disangrai, 5 buah kemiri, ½ sdt merica bubuk, 3 cm kunyit (bumbu halus), 4 lembar daun salam, 2 batang serai (geprek), 20 g asam jawa larutkan, 500 ml santan (opsional), 2 sdm minyak untuk menumis, Kecap manis untuk olesan saat dipanggang.</p>
+                    <p><strong>Cara Membuat:</strong> Cuci ayam hingga bersih. Tumis bumbu halus bersama daun salam dan serai hingga harum. Masukkan ayam, larutan asam jawa, santan jika digunakan, dan masak hingga ayam empuk dan bumbu meresap. Angkat ayam, lalu panggang atau bakar sambil dioles kecap manis hingga bagian luar berwarna kecokelatan dan aroma bakar muncul. Sajikan hangat dengan sambal atau lalapan sesuai selera.</p>
+                    <p><strong>Cara Menyimpan:</strong> Jika sisa, biarkan ayam benar-benar dingin, lalu simpan dalam wadah kedap udara di kulkas. Sebaiknya dikonsumsi dalam waktu maksimal 1-2 hari di kulkas agar rasa dan tekstur masih bagus. Untuk penyimpanan lebih lama, bisa dipisah bagian ayam dan bumbunya, kemudian dibekukan (freezer) hingga ± 1 bulan. Saat akan disajikan, thaw (cairkan) di kulkas semalaman lalu dipanaskan ulang dengan olesan kecap agar tekstur tetap bagus.</p>
+                    <p><strong>Sumber:</strong> Resep “Ayam Bakar Gurih Nikmat” di Kecap Bango.</p>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <h3>Ayam Goreng Bawang Putih</h3>
+                <div class="recipe-image-container">
+                    <img src="ayamayam/ayambaput.jpg" alt="Ayam Goreng Bawang Putih" class="recipe-image">
+                    <button class="read-more-btn">selengkapnya baca disini</button>
+                </div>
+                <div class="recipe-details hidden">
+                    <p><strong>Manfaat:</strong> Ayam goreng bawang putih memberikan manfaat protein tinggi dari daging ayam dan senyawa bawang putih yang dikenal memiliki sifat antibakteri ringan serta menambah aroma dan rasa yang khas. Bila digoreng dengan minyak yang cukup dan tidak terlalu banyak, bisa menjadi menu cepat saji yang lezat namun relatif sederhana.</p>
+                    <p><strong>Bahan:</strong> Ayam bagian paha atau sayap, sesuai selera. Bawang putih (geprek atau haluskan). Garam, lada bubuk, kaldu bubuk, tepung tapioka atau maizena (opsional bila ingin tekstur agak renyah). Air jeruk nipis untuk lumuri ayam agar tidak amis. Minyak goreng cukup banyak untuk menggoreng ayam hingga matang.</p>
+                    <p><strong>Cara Membuat:</strong> Lumuri ayam dengan air jeruk nipis dan sedikit garam, diamkan beberapa menit. Haluskan bawang putih, campur dengan garam, lada, kaldu bubuk, dan bila menggunakan, tepung tapioka/maizena. Lumuri ayam hingga rata. Panaskan minyak dalam jumlah cukup, goreng ayam hingga matang dan kulitnya agak renyah (tersesuaikan dengan selera). Angkat, tiriskan minyak berlebih, sajikan hangat.</p>
+                    <p><strong>Cara Menyimpan:</strong> Jika hanya sisa ayam goreng, biarkan dingin, lalu simpan dalam wadah tertutup di kulkas, maksimal sekitar 1 hari agar tekstur kulit tetap agak renyah. Saat akan disajikan ulang, panaskan di oven atau air fryer agar kulit kembali agak garing, jangan microwave saja agar tidak lembek. Tidak disarankan menyimpan lebih dari 2 hari karena tekstur dan aroma dapat berubah.</p>
+                    <p><strong>Sumber:</strong> Resep “Ayam goreng bawang putih” di Cookpad.</p>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <h3>Ayam Rica-Rica</h3>
+                <div class="recipe-image-container">
+                    <img src="ayamayam/ricaayam.jpg" alt="Ayam Rica-Rica" class="recipe-image">
+                    <button class="read-more-btn">selengkapnya baca disini</button>
+                </div>
+                <div class="recipe-details hidden">
+                    <p><strong>Manfaat:</strong> Menu ayam rica-rica hadir dengan bumbu pedas dan rempah yang kuat seperti cabai, serai, daun jeruk — ini selain menambah rasa juga bisa meningkatkan metabolisme. Daging ayam sebagai sumber protein tetap menjadi unggulan. Cocok untuk yang suka rasa pedas.</p>
+                    <p><strong>Bahan:</strong> 1 ekor ayam (potong 8-10 bagian), 2 cm jahe memarkan, 2 batang serai memarkan, 4 lembar daun jeruk purut. Bumbu halus: 5 siung bawang putih, 5 butir bawang merah, 20 cabai rawit merah, 8 cabai merah besar, garam dan gula pasir. Daun kemangi untuk taburan.</p>
+                    <p><strong>Cara Membuat:</strong> Cuci bersih ayam, beri perasan jeruk nipis dan sedikit garam, diamkan sekitar 10 menit. Haluskan bawang putih, bawang merah, cabai merah dan rawit, tumis hingga harum bersama serai, jahe, daun jeruk. Masukkan ayam, aduk hingga berubah warna. Tambahkan air secukupnya, garam, gula, dan kaldu bubuk jika digunakan. Masak hingga bumbu meresap dan kuah sedikit menyusut atau sesuai selera. Setelah matang, tambahkan daun kemangi, aduk sebentar, lalu angkat dan sajikan hangat.</p>
+                    <p><strong>Cara Menyimpan:</strong> Setelah matang dan dingin, simpan dalam wadah kedap udara di kulkas. Rasa pedas dan rempah-rempah biasanya makin meresap dari waktu ke waktu. Bisa tahan hingga 2 hari. Untuk menyajikan ulang, panaskan dengan sedikit tambahan air jika kuah sudah menyusut terlalu banyak agar daging tidak terlalu kering. Hindari menyimpan lebih dari 3 hari supaya rasa dan tekstur tetap optimal.</p>
+                    <p><strong>Sumber:</strong> Resep “Ayam rica-rica ala Manado” dari Detikfood.</p>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <h3>Ayam Woku</h3>
+                <div class="recipe-image-container">
+                    <img src="ayamayam/ayamwoku.jpg" alt="Ayam Woku" class="recipe-image">
+                    <button class="read-more-btn">selengkapnya baca disini</button>
+                </div>
+                <div class="recipe-details hidden">
+                    <p><strong>Manfaat:</strong> Masakan khas Manado ini kaya akan rempah seperti serai, daun jeruk, kemangi, cabai — sehingga selain protein dari ayam, juga ada kandungan antioksidan dan aroma segar dari daun kemangi dan jeruk. Cocok untuk yang suka cita rasa kuat dan aroma harum.</p>
+                    <p><strong>Bahan:</strong> 1 ekor ayam (atau ≈ 750 g), potong-potong. 2 batang serai memarkan, 1 lembar daun pandan (opsional), 7 lembar daun jeruk purut. Bumbu halus: bawang merah, bawang putih, kemiri, cabe merah keriting, cabe rawit merah, jahe, kunyit. Garam, gula pasir, daun kemangi sebagai taburan.</p>
+                    <p><strong>Cara Membuat:</strong> Cuci ayam bersih, beri perasan jeruk nipis dan sedikit garam. Tumis bumbu halus bersama serai dan daun jeruk hingga harum. Masukkan ayam, aduk rata dengan bumbu. Tambahkan air secukupnya, garam, gula, dan masak hingga ayam empuk dan bumbu meresap. Menjelang akhir, masukkan daun kemangi dan aduk sebentar hingga layu. Angkat, sajikan hangat.</p>
+                    <p><strong>Cara Menyimpan:</strong> Dinginkan dahulu, simpan dalam wadah kedap di kulkas untuk maksimal 2 hari. Saat memanaskan kembali, gunakan api kecil dan sedikit air supaya bumbu tetap lembut dan ayam tidak terlalu kering. Untuk penyimpanan lebih lama, bisa beku di freezer hingga ± 1 bulan, lalu thaw di kulkas semalaman sebelum dipanaskan.</p>
+                    <p><strong>Sumber:</strong> Resep “Ayam Woku Pedas” di Liputan6.</p>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <h3>Ayam Penyet</h3>
+                <div class="recipe-image-container">
+                    <img src="ayamayam/ayampenyet2.jpg" alt="Ayam Penyet" class="recipe-image">
+                    <button class="read-more-btn">selengkapnya baca disini</button>
+                </div>
+                <div class="recipe-details hidden">
+                    <p><strong>Manfaat:</strong> Ayam penyet adalah ayam goreng yang kemudian “ditekan” bersama sambal pedas — memberikan kombinasi protein dari ayam dan vitamin dari sambal (termasuk kapsaisin dari cabai). Bisa jadi pilihan lauk pedas yang menggugah selera.</p>
+                    <p><strong>Bahan:</strong> 500 g ayam, potong sesuai selera. 1 sdt garam, ½ sdt kunyit bubuk, 3 siung bawang putih halus, 1 sdm air jeruk nipis. Untuk sambal ijo: 15 buah cabe hijau besar, 10 cabe rawit hijau, 3 siung bawang putih, 5 siung bawang merah, 1 buah tomat hijau, ½ sdt garam, ¼ sdt gula pasir.</p>
+                    <p><strong>Cara Membuat:</strong> Lumuri ayam dengan garam, kunyit bubuk, bawang putih halus, dan air jeruk nipis. Diamkan ±30 menit agar bumbu meresap. Goreng ayam hingga matang dan berwarna kecokelatan. Tiriskan. Untuk sambal: goreng cabe hijau besar, cabe rawit, bawang merah, bawang putih dan tomat hijau hingga layu; kemudian tumbuk sampai halus, beri garam dan gula pasir, aduk rata. Sajikan ayam goreng di atas sambal, tekan atau “penyet” ayam ke sambal agar meresap. Tambahkan lalapan (timun, kol, kemangi) sesuai selera.</p>
+                    <p><strong>Cara Menyimpan:</strong> Simpan ayam goreng dan sambal secara terpisah dalam wadah kedap udara di kulkas, maksimal 1 hari agar sambal tetap fresh dan ayam tidak lembek. Saat ingin menyajikan kembali, panaskan ayam di oven atau teflon sebentar agar kulitnya tetap agak garing, lalu letakkan di atas sambal yang sudah dipanaskan sebentar. Tidak dianjurkan menyimpan sambal lebih dari 2 hari karena rasa dan aroma pedasnya bisa berubah.</p>
+                    <p><strong>Sumber:</strong> Resep “Ayam Penyet Sederhana dan Enak” di Sasa.</p>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <h3>Cireng Ayam Suwir</h3>
+                <div class="recipe-image-container">
+                    <img src="ayamayam/cirengayam.jpeg" alt="Cireng Ayam Suwir" class="recipe-image">
+                    <button class="read-more-btn">selengkapnya baca disini</button>
+                </div>
+                <div class="recipe-details hidden">
+                    <p><strong>Manfaat:</strong> Walau lebih sebagai camilan, cireng isi ayam suwir memberikan kombinasi karbohidrat (dari tepung tapioka/terigu) dan protein dari ayam suwir. Jika dibuat dengan sedikit minyak dan porsi wajar, bisa menjadi snack relatif ringan dan bergizi.</p>
+                    <p><strong>Bahan:</strong> Kulit cireng: 250-280 g tepung tapioka, 50 g tepung terigu, 1 sdt garam, 1 sdt kaldu bubuk, 1 sdt bawang putih bubuk. Isian ayam suwir: ±250 g dada ayam fillet rebus dan suwir, 3 siung bawang putih, 5 siung bawang merah, 5 buah cabe merah keriting, 5 buah cabe rawit, sereh, daun jeruk.</p>
+                    <p><strong>Cara Membuat:</strong> Rebus atau kukus ayam hingga matang, kemudian suwir-suwir. Tumis bawang merah, bawang putih, cabe, sereh, daun jeruk hingga harum dan masukkan ayam suwir, aduk hingga bumbu meresap. Untuk kulit cireng: campur tepung tapioka, terigu, garam, kaldu bubuk dan bawang putih bubuk. Tuang air panas sedikit demi sedikit sambil uleni hingga kalis. Ambil sejumput adonan kulit, pipihkan, beri isian ayam suwir di tengah, tutup-rapat dan bentuk bulat pipih. Panaskan minyak, goreng cireng hingga kulit matang dan agak keemasan. Angkat dan tiriskan. Sajikan hangat sebagai camilan.</p>
+                    <p><strong>Cara Menyimpan:</strong> Jika ada sisa, biarkan dingin, kemudian simpan dalam wadah tertutup di kulkas, maksimal 1 hari agar kulit cireng tetap kenyal dan tidak lembek. Untuk menyajikan ulang, panaskan melalui teflon tanpa minyak atau sedikit semprot minyak agar kulit tetap agak krenyes. Untuk lebih lama, kulit dan isian bisa dipisah, lalu kulit disimpan di freezer (belum digoreng) hingga ±1 bulan, kemudian goreng saat akan disajikan.</p>
+                    <p><strong>Sumber:</strong> Resep “Cireng isi Ayam Suwir” di Sasa.</p>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <h3>Sup Ayam</h3>
+                <div class="recipe-image-container">
+                    <img src="ayamayam/soupayam.jpg" alt="Sup Ayam" class="recipe-image">
+                    <button class="read-more-btn">selengkapnya baca disini</button>
+                </div>
+                <div class="recipe-details hidden">
+                    <p><strong>Manfaat:</strong> Sup ayam merupakan menu ringan dan hangat yang mengandung protein dari ayam, serta sayuran seperti wortel, kentang, buncis yang memberikan serat dan vitamin. Cocok sebagai menu pemulihan atau untuk cuaca dingin.</p>
+                    <p><strong>Bahan:</strong> 250 g ayam fillet atau bagian sayap/ayam kampung. 5 siung bawang merah, 3 siung bawang putih, wortel, buncis, kentang, jagung manis, seledri, daun bawang. Air ±250-300 ml untuk porsi kecil, garam, merica sesuai selera.</p>
+                    <p><strong>Cara Membuat:</strong> Panaskan sedikit minyak, tumis bawang merah dan bawang putih hingga harum. Masukkan ayam, aduk hingga sedikit berubah warna. Tuangkan air, masukkan wortel, kentang, buncis, jagung, garam, merica, kaldu bubuk jika digunakan. Masak sampai sayuran empuk. Tambahkan daun bawang dan seledri (ikat) menjelang akhir, lalu angkat dan sajikan hangat.</p>
+                    <p><strong>Cara Menyimpan:</strong> Setelah agak dingin, simpan dalam wadah tertutup di kulkas, bisa tahan sekitar 1-2 hari. Saat akan disajikan ulang, panaskan dengan api sedang, tambahkan sedikit air jika kuah sudah mengental agar tidak terlalu pekat. Hindari menyimpan lebih dari 2 hari agar sayuran tidak menjadi lembek dan kuah tetap segar.</p>
+                    <p><strong>Sumber:</strong> Resep “Sop Ayam Benng” di Frisian Flag.</p>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <h3>Opor Ayam</h3>
+                <div class="recipe-image-container">
+                    <img src="ayamayam/oporayam.jpg" alt="Opor Ayam" class="recipe-image">
+                    <button class="read-more-btn">selengkapnya baca disini</button>
+                </div>
+                <div class="recipe-details hidden">
+                    <p><strong>Manfaat:</strong> Opor ayam adalah olahan ayam yang dimasak dalam santan bersama rempah-rempah — memberikan rasa gurih dan aroma harum. Santan memberikan lemak sehat bila tidak berlebihan, serta rempah-rempah menambah profil nutrisi. Cocok untuk hidangan istimewa.</p>
+                    <p><strong>Bahan:</strong> 1 ekor ayam (potong), 1½ liter santan dari 1 kelapa (atau santan instan). 2 batang serai geprek, 4 lembar daun jeruk, 2 lembar daun salam, 2 cm lengkuas geprek. Bumbu halus: 10 butir bawang merah, 4 siung bawang putih, ½ sdt merica bulat, 1½ sdt ketumbar, 4 butir kemiri, 2 cm kunyit. Garam, gula, kaldu bubuk (opsional).</p>
+                    <p><strong>Cara Membuat:</strong> Tumis bawang merah, bawang putih hingga harum bersama serai, daun jeruk, daun salam, lengkuas. Masukkan ayam, aduk hingga berubah warna. Tuang santan encer, masak dengan api kecil hingga ayam empuk dan santan menyusut. Jika menggunakan santan kental, masukkan di akhir dan masak sebentar agar santan tidak pecah. Angkat dan sajikan hangat, biasanya bersama ketupat atau nasi hangat.</p>
+                    <p><strong>Cara Menyimpan:</strong> Setelah dingin, simpan opor dalam wadah kedap udara di kulkas, bisa tahan hingga 2-3 hari. Karena menggunakan santan, ketika memanaskan ulang, gunakan api kecil agar santan tidak pecah dan aduk perlahan. Jika akan menyimpan lebih lama, beku dalam freezer hingga ± 1 bulan. Saat thawing, panaskan perlahan dan aduk agar tekstur tetap halus.</p>
+                    <p><strong>Sumber:</strong> Resep “10 Resep Opor Ayam Lebaran” di Detik.</p>
+                </div>
+            </article>
+            
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const readMoreButtons = document.querySelectorAll('.read-more-btn');
+
+            readMoreButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const details = this.parentElement.nextElementSibling; // The div.recipe-details is the next sibling
+                    if (details.classList.contains('hidden')) {
+                        details.classList.remove('hidden');
+                        this.textContent = 'Sembunyikan';
+                    } else {
+                        details.classList.add('hidden');
+                        this.textContent = 'selengkapnya baca disini';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
